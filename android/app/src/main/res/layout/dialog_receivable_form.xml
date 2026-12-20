@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:overScrollMode="never">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tambah Piutang"
+            android:textColor="@color/navy"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            style="@style/FormLabel"
+            android:text="Nama Pelanggan" />
+
+        <EditText
+            android:id="@+id/etRcvName"
+            style="@style/FormInput"
+            android:hint="Contoh: Bu Siti"
+            android:inputType="textCapWords" />
+
+        <TextView
+            style="@style/FormLabel"
+            android:text="No. HP (Opsional)" />
+
+        <EditText
+            android:id="@+id/etRcvPhone"
+            style="@style/FormInput"
+            android:hint="08xxxxxxxxxx"
+            android:inputType="phone" />
+
+        <TextView
+            style="@style/FormLabel"
+            android:text="Nominal Utang" />
+
+        <EditText
+            android:id="@+id/etRcvAmount"
+            style="@style/FormInput"
+            android:hint="0"
+            android:inputType="number" />
+
+        <TextView
+            style="@style/FormLabel"
+            android:text="Tanggal Utang" />
+
+        <TextView
+            android:id="@+id/tvRcvDate"
+            style="@style/FormInput"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical" />
+
+        <TextView
+            style="@style/FormLabel"
+            android:text="Jatuh Tempo (Opsional)" />
+
+        <TextView
+            android:id="@+id/tvRcvDue"
+            style="@style/FormInput"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:hint="Belum diatur"
+            android:textColorHint="#9AA5BB" />
+
+        <TextView
+            style="@style/FormLabel"
+            android:text="Keterangan (Opsional)" />
+
+        <EditText
+            android:id="@+id/etRcvNote"
+            style="@style/FormInput"
+            android:hint="Contoh: Beli beras 5 karung"
+            android:inputType="textCapSentences" />
+
+        <TextView
+            android:id="@+id/errRcv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/error"
+            android:textSize="12sp"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:gravity="end"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/btnRcvCancel"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:gravity="center"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:text="Batal"
+                android:textColor="@color/muted"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnRcvSave"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:background="@drawable/bg_button_clean"
+                android:backgroundTint="@null"
+                android:paddingStart="24dp"
+                android:paddingEnd="24dp"
+                android:stateListAnimator="@null"
+                android:text="Simpan"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

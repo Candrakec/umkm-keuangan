@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="Beranda" />
+    <item
+        android:id="@+id/nav_trx"
+        android:icon="@drawable/ic_history"
+        android:title="Riwayat" />
+    <item
+        android:id="@+id/nav_report"
+        android:icon="@drawable/ic_bars_nav"
+        android:visible="false"
+        android:title="Laporan" />
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/ic_person_nav"
+        android:title="Akun" />
+</menu>

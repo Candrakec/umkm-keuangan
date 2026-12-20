@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- bingkai -->
+    <path
+        android:pathData="M7,4.5H17A2.5,2.5 0 0 1 19.5,7V17A2.5,2.5 0 0 1 17,19.5H7A2.5,2.5 0 0 1 4.5,17V7A2.5,2.5 0 0 1 7,4.5Z"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FFFFFF" />
+    <!-- garis kepala -->
+    <path
+        android:pathData="M4.5,9.5H19.5"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FFFFFF" />
+    <!-- pin atas -->
+    <path
+        android:pathData="M8.5,2.5V6.5M15.5,2.5V6.5"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeColor="#FFFFFF" />
+    <!-- titik tanggal -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M7.8,12.3h2.4v2.4h-2.4zM13.8,12.3h2.4v2.4h-2.4zM7.8,15.6h2.4v2h-2.4z" />
+</vector>

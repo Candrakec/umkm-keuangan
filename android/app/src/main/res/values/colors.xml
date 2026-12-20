@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1675E1</color>
+    <color name="primary_light">#3A97F5</color>
+    <color name="navy">#101D40</color>
+    <color name="muted">#6B7894</color>
+    <color name="border">#DDE5F3</color>
+    <color name="surface_light">#E8EEF9</color>
+    <color name="bg_top">#FFFFFF</color>
+    <color name="bg_bottom">#EAF0FB</color>
+    <color name="green">#22C55E</color>
+    <color name="red">#EF4444</color>
+    <color name="orange">#F98A1B</color>
+    <color name="error">#E5484D</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Dashboard -->
+    <color name="dash_top">#EAF0FB</color>
+    <color name="dash_mid">#F3F6FC</color>
+    <color name="dash_bottom">#F8FAFE</color>
+    <color name="wave_glass">#26FFFFFF</color>
+    <color name="wave_green">#DCF5E5</color>
+    <color name="wave_red">#FCE1E1</color>
+
+    <!-- Desain baru: Beranda, Tabungan, Piutang -->
+    <color name="page_bg">#F4F7FD</color>
+    <color name="hdr_left">#2790F8</color>
+    <color name="hdr_right">#2790F8</color>
+    <color name="saldo_card">#2790F8</color>
+    <color name="seg_bg">#EEF3FB</color>
+    <color name="seg_selected">#3593F7</color>
+    <color name="seg_selected_text">#FFFFFF</color>
+    <color name="menu_green">#22C55E</color>
+    <color name="menu_orange">#F59E2B</color>
+    <color name="menu_purple">#7C3AED</color>
+    <color name="menu_cyan">#1ED1E3</color>
+    <color name="menu_blue">#1D5FDB</color>
+    <color name="soft_orange">#FFA66B</color>
+    <color name="soft_green">#2FCB74</color>
+    <color name="link_blue">#5B7AB8</color>
+    <color name="seg_text">#4B5775</color>
+    <color name="report_blue">#1675E1</color>
+    <color name="report_green">#1FB77E</color>
+    <color name="report_sub">#5B6B93</color>
+    <color name="menu_label">#4B5775</color>
+
+    <!-- Halaman Riwayat -->
+    <color name="hist_header">#2790F8</color>
+    <color name="accent_blue">#0A5BE0</color>
+</resources>

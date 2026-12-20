@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="34dp"
+    android:height="34dp"
+    android:viewportWidth="34"
+    android:viewportHeight="34">
+    <!-- atap / kanopi -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M6,3H28L31.5,11C31.5,13.2 29.7,15 27.5,15C26,15 24.7,14.2 24,13C23.3,14.2 22,15 20.5,15C19,15 17.7,14.2 17,13C16.3,14.2 15,15 13.5,15C12,15 10.7,14.2 10,13C9.3,14.2 8,15 6.5,15C4.3,15 2.5,13.2 2.5,11Z" />
+    <!-- badan toko -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M5,17H29V29C29,30.1 28.1,31 27,31H7C5.9,31 5,30.1 5,29Z" />
+    <!-- pintu / etalase -->
+    <path
+        android:fillColor="#2790F8"
+        android:pathData="M11,20H23V28H11Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M13,22H21V26H13Z" />
+</vector>

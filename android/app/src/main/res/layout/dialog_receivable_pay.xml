@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Catat Pembayaran"
+        android:textColor="@color/navy"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvPayInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/muted"
+        android:textSize="13sp" />
+
+    <TextView
+        style="@style/FormLabel"
+        android:text="Nominal Dibayar" />
+
+    <EditText
+        android:id="@+id/etPayAmount"
+        style="@style/FormInput"
+        android:hint="0"
+        android:inputType="number" />
+
+    <TextView
+        android:id="@+id/btnPayFull"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:padding="4dp"
+        android:text="Isi sisa utang (lunas)"
+        android:textColor="@color/primary"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+
+    <TextView
+        style="@style/FormLabel"
+        android:text="Tanggal Bayar" />
+
+    <TextView
+        android:id="@+id/tvPayDate"
+        style="@style/FormInput"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center_vertical" />
+
+    <TextView
+        style="@style/FormLabel"
+        android:text="Keterangan (Opsional)" />
+
+    <EditText
+        android:id="@+id/etPayNote"
+        style="@style/FormInput"
+        android:hint="Contoh: Cicilan pertama"
+        android:inputType="textCapSentences" />
+
+    <TextView
+        android:id="@+id/errPay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textColor="@color/error"
+        android:textSize="12sp"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:gravity="end"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/btnPayCancel"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:gravity="center"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:text="Batal"
+            android:textColor="@color/muted"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnPaySave"
+            android:layout_width="wrap_content"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_button_clean"
+            android:backgroundTint="@null"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:stateListAnimator="@null"
+            android:text="Simpan"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>

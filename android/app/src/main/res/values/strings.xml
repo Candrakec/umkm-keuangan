@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BizKu</string>
+    <string name="tagline">Keuangan UMKM\nLebih Mudah</string>
+    <string name="loading_app">Memuat aplikasi...</string>
+</resources>

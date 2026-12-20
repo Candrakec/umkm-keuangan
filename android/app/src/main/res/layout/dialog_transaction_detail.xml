@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="22dp"
+    android:paddingTop="22dp"
+    android:paddingEnd="22dp"
+    android:paddingBottom="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="DETAIL TRANSAKSI"
+        android:textColor="@color/muted"
+        android:textSize="11sp"
+        android:letterSpacing="0.08"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:id="@+id/ivDIcon"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="18dp"
+        android:background="@drawable/bg_circle_green"
+        android:importantForAccessibility="no"
+        android:padding="13dp"
+        android:src="@drawable/ic_arrow_down" />
+
+    <TextView
+        android:id="@+id/tvDAmount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="center"
+        android:textColor="@color/navy"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvDCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:gravity="center"
+        android:textColor="@color/muted"
+        android:textSize="14sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="20dp"
+        android:background="@color/border" />
+
+    <LinearLayout style="@style/DetailRow">
+        <TextView style="@style/DetailLabel" android:text="Jenis transaksi" />
+        <TextView android:id="@+id/tvDType" style="@style/DetailValue" />
+    </LinearLayout>
+    <LinearLayout style="@style/DetailRow">
+        <TextView style="@style/DetailLabel" android:text="Tanggal" />
+        <TextView android:id="@+id/tvDDate" style="@style/DetailValue" />
+    </LinearLayout>
+    <LinearLayout style="@style/DetailRow">
+        <TextView style="@style/DetailLabel" android:text="Waktu" />
+        <TextView android:id="@+id/tvDTime" style="@style/DetailValue" />
+    </LinearLayout>
+    <LinearLayout style="@style/DetailRow">
+        <TextView style="@style/DetailLabel" android:text="Catatan" />
+        <TextView android:id="@+id/tvDNote" style="@style/DetailValue" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnDClose"
+        style="@style/BizButton"
+        android:layout_height="48dp"
+        android:layout_marginTop="18dp"
+        android:text="Tutup" />
+</LinearLayout>
